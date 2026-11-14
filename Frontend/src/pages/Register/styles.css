@@ -1,0 +1,203 @@
+/* ==========================================================================
+   IMPACTLY — OBSIDIAN AURORA: REGISTER STYLES
+   ========================================================================== */
+
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-obsidian);
+  padding: 48px 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.register-container {
+  width: 100%;
+  max-width: 1180px;
+  background: rgba(16, 16, 28, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: var(--radius-xl);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75), 0 0 40px rgba(152, 117, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  overflow: hidden;
+  min-height: 740px;
+  position: relative;
+  z-index: 2;
+}
+
+.register-sidebar {
+  padding: 16px;
+  display: flex;
+}
+
+.register-form-column {
+  padding: 44px 54px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow-y: auto;
+}
+
+.register-mobile-logo {
+  display: none;
+  margin-bottom: 24px;
+}
+
+.register-header {
+  margin-bottom: 28px;
+}
+
+.register-heading {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: #F8F7FF;
+  margin-bottom: 8px;
+  letter-spacing: -0.025em;
+}
+
+.register-subtitle {
+  font-size: 1rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* Password Strength Feedback */
+.strength-meter-wrapper {
+  margin-top: 8px;
+  margin-bottom: 12px;
+}
+
+.strength-meter-bar {
+  height: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.strength-meter-fill {
+  height: 100%;
+  transition: all 0.3s ease;
+  border-radius: 3px;
+}
+
+.strength-meter-fill.weak {
+  width: 25%;
+  background: #EF4444;
+  box-shadow: 0 0 8px rgba(239, 68, 68, 0.6);
+}
+
+.strength-meter-fill.fair {
+  width: 60%;
+  background: #F59E0B;
+  box-shadow: 0 0 8px rgba(245, 158, 11, 0.6);
+}
+
+.strength-meter-fill.strong {
+  width: 100%;
+  background: #10B981;
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.7);
+}
+
+.strength-text {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.775rem;
+  font-weight: 600;
+}
+
+.strength-label-weak {
+  color: #F87171;
+}
+
+.strength-label-fair {
+  color: #FBBF24;
+}
+
+.strength-label-strong {
+  color: #34D399;
+}
+
+.terms-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 18px 0 24px;
+  font-size: 0.85rem;
+  color: #CBD5E1;
+  line-height: 1.4;
+}
+
+.terms-row input {
+  margin-top: 2px;
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent-primary);
+  cursor: pointer;
+}
+
+.terms-row a {
+  color: var(--accent-secondary);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.register-footer {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.register-switch-link {
+  color: var(--accent-primary);
+  font-weight: 700;
+  margin-left: 6px;
+  transition: color var(--transition-fast);
+}
+
+.register-switch-link:hover {
+  color: var(--accent-highlight);
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .register-container {
+    grid-template-columns: 1fr;
+    max-width: 560px;
+  }
+  .register-sidebar {
+    display: none;
+  }
+  .register-form-column {
+    padding: 40px 32px;
+  }
+  .register-mobile-logo {
+    display: block;
+  }
+}
+
+@media (max-width: 540px) {
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .register-form-column {
+    padding: 32px 20px;
+  }
+  .register-heading {
+    font-size: 1.85rem;
+  }
+}

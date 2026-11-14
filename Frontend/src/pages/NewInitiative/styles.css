@@ -1,0 +1,106 @@
+/* ==========================================================================
+   IMPACTLY — OBSIDIAN AURORA: NEW INITIATIVE STYLES
+   ========================================================================== */
+
+.new-initiative-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-obsidian);
+  padding: 48px 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.new-initiative-container {
+  width: 100%;
+  max-width: 1080px;
+  background: rgba(16, 16, 28, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: var(--radius-xl);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75), 0 0 40px rgba(152, 117, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  overflow: hidden;
+  min-height: 640px;
+  position: relative;
+  z-index: 2;
+}
+
+.initiative-sidebar {
+  padding: 44px 40px;
+  background: linear-gradient(145deg, #10101C 0%, #171727 60%, #1F1F35 100%);
+  color: #F8F7FF;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.initiative-sidebar::after {
+  content: '';
+  position: absolute;
+  bottom: -15%;
+  right: -15%;
+  width: 280px;
+  height: 280px;
+  background: radial-gradient(circle, rgba(152, 117, 255, 0.28) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.initiative-form-column {
+  padding: 44px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.tips-box {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  margin-top: 24px;
+}
+
+.tips-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #55D6FF;
+  margin-bottom: 10px;
+}
+
+.tips-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.85rem;
+  color: #CBD5E1;
+}
+
+.tips-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  line-height: 1.4;
+}
+
+@media (max-width: 900px) {
+  .new-initiative-container {
+    grid-template-columns: 1fr;
+    max-width: 580px;
+  }
+  .initiative-sidebar {
+    display: none;
+  }
+  .initiative-form-column {
+    padding: 36px 28px;
+  }
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 76" width="340" height="76" fill="none">
+  <defs>
+    <linearGradient id="aurora-v" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C4B5FD" />
+      <stop offset="50%" stop-color="#9875FF" />
+      <stop offset="100%" stop-color="#6D28D9" />
+    </linearGradient>
+    <linearGradient id="aurora-c" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#55D6FF" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <filter id="aurora-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#9875FF" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <!-- Obsidian Aurora Nexus Emblem -->
+  <g transform="translate(10, 8)" filter="url(#aurora-glow)">
+    <circle cx="30" cy="30" r="14" fill="#9875FF" opacity="0.2" />
+    <path d="M30 6 L48 19 L48 37 L30 54 L30 44 L40 33 L40 23 L30 16 Z" fill="url(#aurora-v)" />
+    <path d="M30 6 L12 19 L12 37 L30 54 L30 44 L20 33 L20 23 L30 16 Z" fill="url(#aurora-c)" />
+    <circle cx="30" cy="30" r="5" fill="#FFFFFF" />
+    <circle cx="30" cy="30" r="2.5" fill="#080810" />
+  </g>
+
+  <!-- Wordmark -->
+  <text x="84" y="47" font-family="'Inter', 'Manrope', sans-serif" font-weight="900" font-size="34" letter-spacing="-0.035em" fill="#F8F7FF">
+    IMPACT<tspan fill="url(#aurora-v)">LY</tspan>
+  </text>
+
+  <!-- Glowing Accent Dot -->
+  <circle cx="282" cy="43" r="4.5" fill="#55D6FF" filter="url(#aurora-glow)" />
+
+  <!-- Tagline -->
+  <text x="86" y="63" font-family="'Inter', sans-serif" font-weight="600" font-size="9" letter-spacing="0.18em" fill="#9292A8">
+    TOGETHER, WE CREATE IMPACT
+  </text>
+</svg>
